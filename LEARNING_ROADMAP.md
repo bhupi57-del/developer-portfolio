@@ -1,5 +1,4 @@
 # K.R. MANGALAM UNIVERSITY | B.Tech CSE | LEARNING ROADMAP
----
 
 ## Assessment: Starting Skill Levels & Specialisation
 - Python : 3 (Intermediate)
@@ -54,9 +53,20 @@
 ---
 
 ## KEY MILESTONES TIMELINE
-- **End of Sem 1:** GitHub profile live, HackerRank Python Basic cert, 1 lab repo[cite: 15]
-- **End of Sem 2:** 50 LeetCode Easy solved, 1 DSA project, Python OOP confident[cite: 15]
-- **End of Sem 3:** Full web presence, SQL cert, 1 database project[cite: 15]
-- **End of Sem 4:** First internship application sent, AWS cert, 1 full-stack project[cite: 15]
-- **End of Sem 5:** Internship complete, 2 specialisation projects, portfolio polished[cite: 15]
-- **End of Sem 6:** Placement secured or strong offers in hand[cite: 15]
+- **End of Sem 1:** GitHub profile live, HackerRank Python Basic cert, 1 lab repo
+- **End of Sem 2:** 50 LeetCode Easy solved, 1 DSA project, Python OOP confident
+- **End of Sem 3:** Full web presence, SQL cert, 1 database project
+- **End of Sem 4:** First internship application sent, AWS cert, 1 full-stack project
+- **End of Sem 5:** Internship complete, 2 specialisation projects, portfolio polished
+- **End of Sem 6:** Placement secured or strong offers in hand
+
+<---
+
+## MY PERSONALISATION
+- **Semester 1 subjects (KRMU):** <apne syllabus ke subjects, comma se alag karke>
+- **Personal project idea:** <jo project aapko sach mein banana hai>
+- **Monthly targets (Semester 1):**
+  - Month 1: Complete 10 HackerRank problems, attempt Python Basic test
+  - Month 2: Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp
+  - Month 3: Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems
+- **Mentor:** <faculty ya senior ka naam>>
