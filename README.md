@@ -1,5 +1,4 @@
-# developer-portfolio
-My developer portfolio and learning journey
+
 # Bhupender Saini
 
 ### B.Tech CSE (AI/ML) Student
