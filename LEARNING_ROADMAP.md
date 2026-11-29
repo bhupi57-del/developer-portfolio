@@ -60,13 +60,13 @@
 - **End of Sem 5:** Internship complete, 2 specialisation projects, portfolio polished
 - **End of Sem 6:** Placement secured or strong offers in hand
 
-<---
+---
 
 ## MY PERSONALISATION
-- **Semester 1 subjects (KRMU):** <apne syllabus ke subjects, comma se alag karke>
-- **Personal project idea:** <jo project aapko sach mein banana hai>
+- **Semester 1 subjects (KRMU):** Electronics, Maths, CS Fundamentals, Python, Makers Lab
+- **Personal project idea:** An all-in-one website
 - **Monthly targets (Semester 1):**
   - Month 1: Complete 10 HackerRank problems, attempt Python Basic test
   - Month 2: Solve 10 LeetCode Easy problems, complete HTML LAB on freeCodeCamp
   - Month 3: Earn HackerRank Python Basic certificate, reach 25 LeetCode Easy problems
-- **Mentor:** <faculty ya senior ka naam>>
+- **Mentor:** Mr. Rajesh
